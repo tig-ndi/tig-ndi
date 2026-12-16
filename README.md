@@ -9,11 +9,11 @@
 <br>
 
 <p align="center">
-  <a href="mailto:aydintaherkhani2218@gmail.com"><sub><img src="https://cdn.simpleicons.org/gmail/8B949E" width="16" height="16" alt=""></sub>&nbsp; Email</a>
+  <a href="mailto:aydintaherkhani2218@gmail.com"><sub><img src="https://cdn.simpleicons.org/gmail/8B949E" width="19" height="19" alt=""></sub></a>&ensp;<a href="mailto:aydintaherkhani2218@gmail.com">Email</a>
   &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
-  <a href="https://t.me/Aydinthr"><sub><img src="https://cdn.simpleicons.org/telegram/8B949E" width="16" height="16" alt=""></sub>&nbsp; Telegram</a>
+  <a href="https://t.me/Aydinthr"><sub><img src="https://cdn.simpleicons.org/telegram/8B949E" width="19" height="19" alt=""></sub></a>&ensp;<a href="https://t.me/Aydinthr">Telegram</a>
   &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
-  <a href="[YOUR_LINKEDIN_URL](https://www.linkedin.com/in/aydinthr/)"><sub><img src="https://api.iconify.design/mdi/linkedin.svg?color=%238B949E" width="16" height="16" alt=""></sub>&nbsp; LinkedIn</a>
+  <a href="https://www.linkedin.com/in/aydinthr/"><sub><img src="https://api.iconify.design/mdi/linkedin.svg?color=%238B949E" width="22" height="22" alt=""></sub></a>&ensp;<a href="https://www.linkedin.com/in/aydinthr/">LinkedIn</a>
 </p>
 
 <br>
