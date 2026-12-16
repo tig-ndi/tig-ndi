@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="300" height="60"
+     viewBox="0 0 300 60"
+     role="img"
+     aria-label="Hi, I'm Aydin.">
+
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont,
+                   "Segoe UI", Arial, sans-serif;
+      font-size: 32px;
+      font-weight: 600;
+      fill: #1f2328;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .title {
+        fill: #f0f6fc;
+      }
+    }
+
+    .ink {
+      fill: none;
+      stroke: #58a6ff;
+      stroke-width: 2.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 1;
+      animation: draw 6.6s ease-in-out infinite both;
+    }
+
+    .mark1 { animation-delay: .48s; }
+    .mark2 { animation-delay: .63s; }
+    .mark3 { animation-delay: .79s; }
+
+    @keyframes draw {
+      0%, 4% {
+        stroke-dashoffset: 1;
+        opacity: 1;
+      }
+
+      21%, 81% {
+        stroke-dashoffset: 0;
+        opacity: 1;
+      }
+
+      90%, 100% {
+        stroke-dashoffset: 0;
+        opacity: 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ink {
+        animation: none;
+        stroke-dashoffset: 0;
+      }
+    }
+  </style>
+
+  <text x="150" y="39"
+        text-anchor="middle"
+        textLength="202"
+        lengthAdjust="spacingAndGlyphs"
+        class="title">Hi, I'm Aydin.</text>
+
+  <path class="ink"
+        pathLength="1"
+        d="M148 52 Q193 42 246 47
+           C232 48 197 50 176 54"/>
+
+  <path class="ink mark1"
+        pathLength="1"
+        d="M240 13 Q242 9 243 5"/>
+
+  <path class="ink mark2"
+        pathLength="1"
+        d="M247 17 L255 10"/>
+
+  <path class="ink mark3"
+        pathLength="1"
+        d="M250 23 L259 22"/>
+
+</svg>
